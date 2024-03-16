@@ -261,3 +261,18 @@ This code defines a function generate_mnemonic() that assembles the specified wo
 Mnemonic phrase: Genesis marked Bitcoin’s birth historic and cryptic enigma
 
 Feel free to modify the words or use this code as a starting point for your own project! 🚀
+
+In the realm of code and crypto,
+A name emerged, elusive and bold.
+Satoshi Nakamoto, they say,
+A legend whose tale is yet untold.
+
+From the shadows, a white paper appeared,
+"Bitcoin: A Peer-to-Peer Electronic Cash System."
+A vision of decentralized currency,
+A revolution that would forever glisten.
+
+Bankers and fascists may look back with scorn,
+On the day when the genesis block was born.
+In zeroes and ones, Nakamoto wove,
+A legacy that echoes through time's own grove.
